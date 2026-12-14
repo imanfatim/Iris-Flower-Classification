@@ -1,0 +1,9 @@
+IRIS FLOWER CLASSIFICATION PROJECT
+
+              Model  Accuracy  Precision    Recall  F1 Score
+Logistic Regression 93.333333  93.333333 93.333333 93.333333
+                KNN 93.333333  94.444444 93.333333 93.265993
+      Decision Tree 93.333333  93.333333 93.333333 93.333333
+
+Best Model: Logistic Regression
+Predicted Species: setosa
