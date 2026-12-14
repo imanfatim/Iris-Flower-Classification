@@ -51,9 +51,6 @@ small_dataset/
 ├── venv/
 │
 ├── main.py
-├── preprocessing.py
-├── modify.py
-├── prediction.py
 ├── requirements.txt
 ├── README.md
 ├── .env
